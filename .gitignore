@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.h5
+*.png
+*.zip
+*.csv
+logs/
+data/

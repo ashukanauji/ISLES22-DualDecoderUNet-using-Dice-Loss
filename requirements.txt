@@ -1,0 +1,7 @@
+numpy
+nibabel
+opencv-python
+tensorflow
+scikit-learn
+tqdm
+matplotlib
